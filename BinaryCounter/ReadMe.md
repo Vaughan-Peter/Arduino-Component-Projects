@@ -80,19 +80,13 @@ Below are three short demos related to this project:
 
 ### 🎥 Demo #1
 
-**Title / Description (replace with your own):**
-
 👉 https://www.youtube.com/shorts/8bdVb5P90oU
 
 ### 🎬 Demo #2
 
-**Title / Description (replace with your own):** *Short walkthrough showing how Y works.*
-
 👉 https://www.youtube.com/shorts/l81iKlkvmDI
 
 ### 🎬 Demo #3
-
-**Title / Description (replace with your own):**
 
 👉 https://youtube.com/shorts/d9HEY4Bg56w
 ---
