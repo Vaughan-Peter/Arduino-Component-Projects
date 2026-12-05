@@ -15,10 +15,14 @@ This Arduino project cycles through **four different LED lighting patterns** usi
 
 ---
 
-## 🎬 See It In Action
+## 📺 Featured Shorts
 
-Watch a live demo of the project on YouTube:  
-▶️ **[https://www.youtube.com/shorts/6Pcoy_tuTTU](https://www.youtube.com/shorts/6Pcoy_tuTTU)**
+- 🔗 [Watch Short 1](https://www.youtube.com/shorts/_jnG5FBIqdA)
+- 🔗 [Watch Short 2](https://www.youtube.com/shorts/1LlBJGCEUrE)
+- 🔗 [Watch Short 3](https://www.youtube.com/shorts/6Pcoy_tuTTU)
+- 🔗 [Watch Short 4](https://www.youtube.com/shorts/QT-7MoyOdkc)
+- 🔗 [Watch Short 5](https://www.youtube.com/shorts/Coi1O_a3PDU)
+- 🔗 [Watch Short 6](https://youtube.com/shorts/oLovG6k1FXA)
 
 ---
 
