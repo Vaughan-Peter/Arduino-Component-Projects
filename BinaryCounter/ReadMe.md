@@ -76,7 +76,7 @@ For example:
 
 ## Demo Videos
 
-Below are two short demos related to this project:
+Below are three short demos related to this project:
 
 ### 🎥 Demo #1
 
@@ -90,6 +90,11 @@ Below are two short demos related to this project:
 
 👉 https://www.youtube.com/shorts/l81iKlkvmDI
 
+### 🎬 Demo #3
+
+**Title / Description (replace with your own):**
+
+👉 https://youtube.com/shorts/d9HEY4Bg56w
 ---
 
 ## 🤝 Collaboration
