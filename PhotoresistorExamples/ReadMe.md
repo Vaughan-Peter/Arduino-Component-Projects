@@ -88,7 +88,7 @@ You’re free to use, modify, and share for educational and personal projects.
 
 **Author:** [Peter Vaughan](https://github.com/Vaughan-Peter)  
 **YouTube:** [@Peter Vaughan – Photo-Resistor Video 1](https://www.youtube.com/shorts/1LlBJGCEUrE)  
-**YouTube:** [@Peter Vaughan – Photo-Resistor Video 2](https://youtube.com/shorts/tuR5_kP9XWc)
+**YouTube:** [@Peter Vaughan – Photo-Resistor Video 2](https://youtube.com/shorts/tuR5_kP9XWc)  
 **Last Updated:** December 2026
 
 ---
