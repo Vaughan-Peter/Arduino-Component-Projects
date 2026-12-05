@@ -88,7 +88,8 @@ You’re free to use, modify, and share for educational and personal projects.
 
 **Author:** [Peter Vaughan](https://github.com/Vaughan-Peter)  
 **YouTube:** [@Peter Vaughan – Arduino Learning](https://www.youtube.com/shorts/1LlBJGCEUrE)  
-**Last Updated:** October 2025
+**YouTube:** [@Peter Vaughan – Arduino Learning](https://youtube.com/shorts/tuR5_kP9XWc)
+**Last Updated:** December 2026
 
 ---
 
